@@ -1,0 +1,32 @@
+.groups {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+}
+
+.group {
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  gap: 1rem;
+  align-items: start;
+}
+
+.category {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text);
+  padding-top: 0.3rem;
+}
+
+.items {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+@media (max-width: 560px) {
+  .group {
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+  }
+}
